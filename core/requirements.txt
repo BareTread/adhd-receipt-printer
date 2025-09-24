@@ -1,0 +1,20 @@
+# ADHD Thermal Printer System Dependencies
+# Core thermal printing libraries
+python-escpos>=3.1
+pyserial>=3.5
+
+# Image and QR code support for future features  
+pillow>=9.0.0
+qrcode>=7.3.0
+
+# Web automation and API integration (for future N8N workflows)
+requests>=2.28.0
+python-dotenv>=0.19.0
+
+# Optional: AI integration (install when needed)
+# openai>=1.0.0
+# google-api-python-client>=2.0.0  
+
+# Optional: Android app development (install when needed)  
+# kivy>=2.1.0
+# buildozer>=1.4.0

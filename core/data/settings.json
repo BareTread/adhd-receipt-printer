@@ -1,0 +1,7 @@
+{
+  "printer_port": "COM3",
+  "ai_enabled": false,
+  "openai_api_key": "",
+  "receipt_width": 32,
+  "adhd_mode": true
+}

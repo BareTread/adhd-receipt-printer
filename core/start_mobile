@@ -1,0 +1,5 @@
+#!/bin/bash
+# Quick Mobile Printer Server Starter
+
+cd /home/alin/organizer
+python3 mobile_web_server.py

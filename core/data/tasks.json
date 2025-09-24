@@ -1,0 +1,306 @@
+[
+  {
+    "id": "1758663248679",
+    "text": "TEST - MASTER SYSTEM FIXED!",
+    "priority": "medium",
+    "created": "2025-09-23 21:31:44",
+    "timestamp": 1758659504,
+    "source": "final_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "FINAL TEST - SYSTEM READY!",
+    "priority": "medium",
+    "created": "2025-09-23 21:32:14",
+    "timestamp": 1758659534,
+    "source": "final_tasks.json"
+  },
+  {
+    "id": "1758659562039",
+    "text": "",
+    "priority": "medium",
+    "created": "2025-09-23T21:32:42.039128",
+    "timestamp": 1758659562,
+    "source": "enhanced_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "TEST 3: Master system working test",
+    "priority": "medium",
+    "created": "2025-09-23 21:34:34",
+    "timestamp": 1758659674,
+    "source": "final_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "TEST: Task adding works perfectly",
+    "priority": "medium",
+    "created": "2025-09-23 21:35:34",
+    "timestamp": 1758659734,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Testing my ADHD system!",
+    "priority": "medium",
+    "created": "2025-09-23 21:37:17",
+    "timestamp": 1758659837,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "GSAFDA",
+    "priority": "medium",
+    "created": "2025-09-23 21:37:43",
+    "timestamp": 1758659863,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "ASDASDA",
+    "priority": "medium",
+    "created": "2025-09-23 21:37:47",
+    "timestamp": 1758659867,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "ASDASDASD",
+    "priority": "medium",
+    "created": "2025-09-23 21:37:49",
+    "timestamp": 1758659869,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "SADAS D",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:44",
+    "timestamp": 1758659924,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "DSA DAS DASD ASD ",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:47",
+    "timestamp": 1758659927,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "FIXED PRINTER TEST - This should print!",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:48",
+    "timestamp": 1758659928,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "WHO ASD AAS D",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:54",
+    "timestamp": 1758659934,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "SAD ASD ",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:56",
+    "timestamp": 1758659936,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Second test - printing should work now!",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:56",
+    "timestamp": 1758659936,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "ASD ASDASDAS DAS DASD",
+    "priority": "medium",
+    "created": "2025-09-23 21:38:58",
+    "timestamp": 1758659938,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "SDASDASD",
+    "priority": "medium",
+    "created": "2025-09-23 21:39:29",
+    "timestamp": 1758659969,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "FORMATTED TEST - proper spacing and layout",
+    "priority": "medium",
+    "created": "2025-09-23 21:41:11",
+    "timestamp": 1758660071,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "BEAUTIFUL FORMATTING TEST - with proper spacing and multiple lines to test wrapping functionality",
+    "priority": "medium",
+    "created": "2025-09-23 21:41:58",
+    "timestamp": 1758660118,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "CORRECTED SPACING - should be perfect now that paper jam is fixed",
+    "priority": "medium",
+    "created": "2025-09-23 21:42:59",
+    "timestamp": 1758660179,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "MINIMAL SPACING TEST - just right amount",
+    "priority": "medium",
+    "created": "2025-09-23 21:43:58",
+    "timestamp": 1758660238,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Buy groceries",
+    "priority": "medium",
+    "created": "2025-09-23 21:45:55",
+    "timestamp": 1758660355,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Finish project report",
+    "priority": "medium",
+    "created": "2025-09-23 21:45:57",
+    "timestamp": 1758660357,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "JEREMY",
+    "priority": "medium",
+    "created": "2025-09-23 21:47:01",
+    "timestamp": 1758660421,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Test beautiful formatting with bigger fonts and frames",
+    "priority": "high",
+    "created": "2025-09-23 21:50:43",
+    "timestamp": 1758660643,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "The book uses thin and light yet durable Tomoe River S paper. The paper has supported the Hobonichi Techo for over 20 years with its special characteristics, but it\u2019ll be undergoing an overhaul starting with the 2024 edition techos. The paper is more resistant to bleed through, lighter despite being the same thickness, and has a smoother surface by adjusting the fibers of the paper.",
+    "priority": "medium",
+    "created": "2025-09-23 21:50:43",
+    "timestamp": 1758660643,
+    "source": "test_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "URGENT task with special formatting",
+    "priority": "urgent",
+    "created": "2025-09-23 21:50:48",
+    "timestamp": 1758660648,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "Call dentist",
+    "priority": "high",
+    "created": "2025-09-23 21:52:24",
+    "timestamp": 1758660744,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "FIXED PRINTER TEST - beautiful formatting working!",
+    "priority": "urgent",
+    "created": "2025-09-23 21:54:28",
+    "timestamp": 1758660868,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "who sad asd ad a",
+    "priority": "urgent",
+    "created": "2025-09-23 21:56:22",
+    "timestamp": 1758660982,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "asda sdas ",
+    "priority": "urgent",
+    "created": "2025-09-23 21:56:28",
+    "timestamp": 1758660988,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "who did what to jeremy",
+    "priority": "urgent",
+    "created": "2025-09-23 21:56:41",
+    "timestamp": 1758661001,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "\u2705 LOW priority task added! \ud83d\udccb who did what to jeremy \ud83c\udd94 ID: 1758661011654 \ud83d\udda8\ufe0f Beautiful receipt printed!",
+    "priority": "low",
+    "created": "2025-09-23 21:57:20",
+    "timestamp": 1758661040,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "No Hanging - Subprocess isolation prevents freezes",
+    "priority": "low",
+    "created": "2025-09-23 21:57:50",
+    "timestamp": 1758661070,
+    "source": "workflow_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "call dentist about root canal",
+    "priority": "urgent",
+    "created": "2025-09-23 22:03:34",
+    "timestamp": 1758661414,
+    "source": "enhanced_tasks.json"
+  },
+  {
+    "id": "1758663248679",
+    "text": "buy groceries this week",
+    "priority": "high",
+    "created": "2025-09-23 22:03:56",
+    "timestamp": 1758661436,
+    "source": "enhanced_tasks.json"
+  },
+  {
+    "id": "1758659244052",
+    "text": "JEREMY - This absolutely will not hang!",
+    "priority": "medium",
+    "created": "2025-09-23T22:34:08.679509",
+    "timestamp": 1758663248,
+    "source": "final_tasks.json"
+  },
+  {
+    "id": "1758659437751",
+    "text": "Learning from CodingWithLewis repo",
+    "priority": "medium",
+    "created": "2025-09-23T22:34:08.679509",
+    "timestamp": 1758663248,
+    "source": "final_tasks.json"
+  }
+]

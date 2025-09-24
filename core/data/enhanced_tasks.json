@@ -1,0 +1,59 @@
+{
+  "0": {
+    "id": "1758659562039",
+    "original_text": "Research new ADHD productivity techniques from GitHub",
+    "enhanced_data": {
+      "title": "Research new ADHD productivity",
+      "priority": "medium",
+      "breakdown": [],
+      "estimated_time": "15 min",
+      "motivation": "You got this! \ud83e\udde0\u26a1"
+    },
+    "created": "2025-09-23T21:32:42.039128",
+    "completed": false
+  },
+  "1758661414782": {
+    "description": "call dentist about root canal",
+    "priority": "urgent",
+    "due_date": "2025-09-24",
+    "raw_input": "call dentist urgent tomorrow about root canal",
+    "micro_steps": [
+      "Find contact info",
+      "Make the call",
+      "Follow up if needed"
+    ],
+    "created": "2025-09-23 22:03:34",
+    "timestamp": 1758661414,
+    "completed_steps": [
+      1
+    ]
+  },
+  "1758661436756": {
+    "description": "buy groceries this week",
+    "priority": "high",
+    "due_date": null,
+    "raw_input": "buy groceries later this week maybe low priority",
+    "micro_steps": [
+      "Make shopping list",
+      "Go to store/website",
+      "Complete purchase"
+    ],
+    "created": "2025-09-23 22:03:56",
+    "timestamp": 1758661436,
+    "completed_steps": []
+  },
+  "1758664700787": {
+    "description": "call dentist appointment",
+    "priority": "urgent",
+    "due_date": "2025-09-24",
+    "raw_input": "call dentist urgent appointment tomorrow",
+    "micro_steps": [
+      "Find contact info",
+      "Make the call",
+      "Follow up if needed"
+    ],
+    "created": "2025-09-23 22:58:20",
+    "timestamp": 1758664700,
+    "completed_steps": []
+  }
+}
