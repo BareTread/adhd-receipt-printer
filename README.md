@@ -143,7 +143,7 @@ This system represents a breakthrough in thermal printer QR reliability. The QR 
 
 ## 📄 License
 
-Open source - built for the ADHD community.
+[MIT + No Capture 1.1 with a permanent Anthropic exclusion](LICENSE).
 
 ---
 
